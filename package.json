@@ -1,0 +1,9 @@
+{
+  "name": "egg-tracker",
+  "version": "1.0.0",
+  "description": "Egg consumption tracker for the squad",
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
